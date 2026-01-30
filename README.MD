@@ -1,0 +1,1 @@
+This project named odin recipies. I will be using HTML in this project to make a static page that will contain some recipies. It will also lead to other pages.
